@@ -1,0 +1,8 @@
+packages:
+  "lucide-react": "already installed but listed for icons"
+  "recharts": "already installed for charts"
+  "date-fns": "date formatting"
+
+notes:
+  - New client portal uses separate localStorage token ('client_token') and bypasses the global fetch interceptor by using direct fetch, or overriding headers for tanstack query.
+  - Kanban board in CRM is implemented visually; statuses are updated via a dialog to keep it accessible and simple without extra drag-and-drop libraries.
